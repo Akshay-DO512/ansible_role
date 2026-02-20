@@ -1,0 +1,7 @@
+- name: install git
+  action: yum pkg="{{pkg1}}" state=present
+
+- name: install tree
+  action: yum pkg="{{pkg2}}" state=present
+
+

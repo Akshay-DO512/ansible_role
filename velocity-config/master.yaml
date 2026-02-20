@@ -1,0 +1,12 @@
+---
+
+- hosts: devlinux
+  connection: ssh
+  user: velocity
+  become: yes
+  gather_facts: yes
+
+  roles:
+    - httpd_role
+    - config_role
+
