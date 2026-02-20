@@ -2,7 +2,7 @@
 
 - hosts: devlinux
   connection: ssh
-  user: velocity
+  user: akshay
   become: yes
   gather_facts: yes
 
